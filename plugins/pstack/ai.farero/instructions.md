@@ -4,9 +4,10 @@ pstack's skills were written for Cursor. This package keeps their text unchanged
 
 ## Read the skills
 
-- Read a skill before you use it: call `plugin_guide` with `plugin: "pstack"` and `skill: "<name>"`. When the answer gives a next offset, read again from that offset until you have the whole text.
-- A skill names other skills as `../<name>/SKILL.md`, `/<name>` or **<name>**. Read each one the same way before you apply it.
-- A skill names its own files, such as `playbooks/feature.md` or `references/explorer-prompt.md`. Read a file with `plugin_guide`, the same `skill`, and `file` set to its path inside the skill's folder. The answer lists the files of each skill.
+- Each pstack skill is a skill of this chat, in a folder of its own. Load it with your skill tool before you use it. Its text starts with these rules and ends with the skill.
+- A skill names other skills as `../<name>/SKILL.md`, `/<name>` or **<name>**. Load each one with your skill tool before you apply it. The note at the top of a skill says how the skill folders are named.
+- A skill names its own files, such as `playbooks/feature.md` or `references/explorer-prompt.md`. Read them from the skill's folder.
+- In a chat without pstack skills of its own, read the same text with `plugin_guide` instead: `plugin: "pstack"`, `skill: "<name>"`, and `file` set to a path inside the skill's folder. When the answer gives a next offset, read again from that offset until you have the whole text.
 - The `pstack-on-farero` skill lists every pstack skill, the roles, the Workflow templates and what this package leaves out.
 
 ## Helpers

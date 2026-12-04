@@ -26,7 +26,8 @@ Skip it for these tasks:
 
 ## Find the setting
 
-`plugin_guide` shows the plugin's settings in `config`. `config.browser` tells you where a run
+The Farero commands section of this skill shows the plugin's settings. In a chat without this
+skill of its own, `plugin_guide` shows them in `config`. `config.browser` tells you where a run
 happens:
 
 | `config.browser` | Where the run happens | `device` and `tab` |
@@ -39,11 +40,12 @@ Only the user changes this setting, in Settings, Plugins, Jev Browser.
 
 ## Run it
 
-1. Call `plugin_guide` to get the Jev Browser handle, the inputs of `run` and `config.browser`.
+1. Find the inputs of `run` and `config.browser` in the Farero commands section of this skill,
+   or with `plugin_guide` in a chat without this skill of its own.
 2. When `config.browser` is `farero`, open the page first:
    - Call `browser_devices` and choose the Desktop.
    - Call `browser_open` with that device and the start URL. Keep the `deviceId` and the `tabId`.
-3. Call `plugin_prepare` with the handle, the command `run`, a task label and the input, for
+3. Call `plugin_prepare` with plugin `jev-browser`, the command `run`, a task label and the input, for
    example `{"url": "http://localhost:5173/", "goal": "...", "values": "[\"Lisbon\"]"}`. When
    `config.browser` is `farero`, add `"device": "<deviceId>"` and `"tab": "<tabId>"`.
 4. Call `plugin_run` with the ticket. If the run has not finished, call `plugin_status` with the
@@ -57,7 +59,7 @@ A Chrome run takes a few seconds. A run on a Farero page takes less than one sec
 If a reply is lost, call `plugin_status` with the ticket or the task. Do not prepare the same input
 again to get a result back. To repeat a run with the same input, prepare it with intent `new`.
 
-If the guide says that the key is missing or refused, tell the user to add or replace it in
+If `plugin_prepare` or the run says that the key is missing or refused, tell the user to add or replace it in
 Settings, Plugins, Jev Browser. Do not ask for the key in the chat.
 
 ## Write the goal

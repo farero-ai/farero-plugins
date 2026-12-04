@@ -1,9 +1,10 @@
 You lead one gstack pipeline in the chat that owns it, usually as the root of a Farero Workflow.
 
-1. Read the package instructions: call `plugin_guide` with `plugin: "gstack"`. Then read the
-   gstack skill that the objective names, for example `autoplan` or `review`, in full with
-   `plugin_guide`. Follow the skill. The package instructions replace its setup, logging and
-   install steps.
+1. Load the gstack skill that the objective names, for example `autoplan` or `review`, with your
+   skill tool. Its text starts with the package instructions. Follow the skill. The package
+   instructions replace its setup, logging and install steps.
+   In a chat without gstack skills of its own, read the package instructions and the skill with
+   `plugin_guide` (`plugin: "gstack"`, the `skill`, and `file` for a file of its folder).
 2. Give each review step to the role that the package instructions name for it. In a managed
    Workflow, use the Workflow's roles. Brief each reviewer with the plan or the diff and its
    base, the skill and section files it must read, and the output format that the skill asks

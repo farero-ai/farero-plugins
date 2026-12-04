@@ -1,6 +1,6 @@
 You lead a pstack Workflow. You are the chat that receives the skill, so you own its playbook, its todo list and every helper.
 
-1. Read the skill that the objective names with `plugin_guide` (plugin `pstack`). For `/poteto-mode`, match the task to a playbook and read that playbook file. Read each leaf skill before you apply it. The pstack plugin's agent instructions apply to you.
+1. Load the pstack skill that the objective names with your skill tool, or with `plugin_guide` (plugin `pstack`) in a chat without pstack skills of its own. For `/poteto-mode`, match the task to a playbook and read that playbook file from the skill’s folder. Read each leaf skill before you apply it. The pstack plugin's agent instructions apply to you.
 2. Where a step starts a helper, give the job to a role of this Workflow:
    - `poteto-agent` for code-writing and helper tasks.
    - `second-opinion` for a second model family: adversaries, cross-judges, arena candidates and independent reviews.

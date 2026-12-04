@@ -5,7 +5,7 @@ description: Start here for pstack in Farero. Lists every pstack skill and when 
 
 # pstack in Farero
 
-pstack is Lauren Tan's set of agent workflows. This package holds pstack 0.15.36 from https://github.com/cursor/plugins/tree/main/pstack, with each upstream file unchanged. The skills were written for Cursor. The pstack plugin's agent instructions say how their Cursor steps work in Farero. `plugin_guide` gives you those instructions with the plugin entry and with each skill.
+pstack is Lauren Tan's set of agent workflows. This package holds pstack 0.15.36 from https://github.com/cursor/plugins/tree/main/pstack, with each upstream file unchanged. The skills were written for Cursor. The pstack plugin's agent instructions say how their Cursor steps work in Farero. They are at the top of each pstack skill, and `plugin_guide` gives them with each skill in a chat without pstack skills of its own.
 
 ## Where to start
 

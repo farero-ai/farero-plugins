@@ -1,7 +1,7 @@
 {
 	"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
 	"name": "jevgrep",
-	"version": "0.8.5-farero.2",
+	"version": "0.8.5-farero.3",
 	"description": "Ask a question about a repository and get the relevant files and source excerpts. Uses your own Jev provider key.",
 	"author": { "name": "Farero", "url": "https://farero.ai" },
 	"homepage": "https://github.com/dzhng/jevgrep",

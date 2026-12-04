@@ -12,7 +12,9 @@ programs, and its own browser. This package contains none of those programs. It 
 instructions (`ai.farero/instructions.md`) that tell the agent how each gstack step maps to
 Farero:
 
-- The agent reads a skill and the files in its folder through `plugin_guide`.
+- Each skill is a skill of the chat. Farero writes these instructions at the top of each
+  `SKILL.md`, and the agent reads the other files from the skill's folder. A chat whose
+  provider cannot load skill folders reads the same text through `plugin_guide`.
 - It skips gstack's startup block, telemetry, update checks, question tuning, onboarding and
   every log or receipt step. It never runs a gstack program and never tells you to run gstack's
   installer.

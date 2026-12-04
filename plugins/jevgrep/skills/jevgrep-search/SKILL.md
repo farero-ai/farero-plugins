@@ -12,9 +12,9 @@ run `jg`, `npm` or `npx` yourself, and do not ask the user for an API key in cha
 
 ## Run a search
 
-1. Call `plugin_guide` to get the current Jevgrep handle and the exact inputs of `search` and
-   `files`.
-2. Call `plugin_prepare` with that handle, the command `search` and the input, for example
+1. Find the exact inputs of `search` and `files` in the Farero commands section of this skill.
+   In a chat without this skill of its own, `plugin_guide` lists them.
+2. Call `plugin_prepare` with plugin `jevgrep`, the command `search` and the input, for example
    `{"question": "Where is authentication checked before a request reaches a handler?"}`.
    Add `path` to search one folder of the worktree, and `exclude` to skip one gitignore pattern.
 3. Call `plugin_run` with the ticket. A search can take minutes. If it is still running, call
@@ -24,7 +24,7 @@ Each search sends source to the user's provider and can cost money. If a respons
 `plugin_status` with the ticket or task. Do not prepare the same search again to recover a
 result. After you change files and need a fresh answer, prepare a new search with intent `new`.
 
-If the guide says the key is missing or rejected, tell the user to add or replace it in
+If `plugin_prepare` or the run says the key is missing or rejected, tell the user to add or replace it in
 Settings, Plugins, Jevgrep. Saving a key does not run a search.
 
 ## Check the scope first

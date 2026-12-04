@@ -8,19 +8,23 @@ the rule here.
 
 ## Read the skills
 
-- Read a skill before you use it: call `plugin_guide` with `plugin: "gstack"` and
-  `skill: "<name>"`. When the answer gives a next offset, call again with `offset` set to it until
-  you have the whole text.
+- Each gstack skill is a skill of this chat, in a folder of its own. Load it with your skill
+  tool. Its text starts with these rules and ends with the skill.
 - A skill names files as `~/.claude/skills/gstack/<path>`, `$GSTACK_ROOT/<path>` or
-  `.claude/skills/gstack/<path>`. Read them this way:
-  - `<skill>/SKILL.md`: `plugin_guide` with that `skill`.
+  `.claude/skills/gstack/<path>`. Read them from the skill folders, which are next to each other.
+  The note at the top of the skill says how they are named:
+  - `<skill>/SKILL.md`: load that skill with your skill tool.
   - `<skill>/<file>`, for example `review/checklist.md` or `autoplan/sections/ceo-phase.md`:
-    `plugin_guide` with that `skill` and `file` set to the path inside the skill's folder.
+    `<file>` in that skill's folder.
   - `ETHOS.md`, `docs/askuserquestion-cjk.md`, `docs/askuserquestion-split.md`,
-    `docs/test-value-bar.md` and `scripts/jargon-list.json`: `plugin_guide` with
-    `skill: "gstack-on-farero"` and `file: "upstream/<path>"`.
+    `docs/test-value-bar.md` and `scripts/jargon-list.json`: `upstream/<path>` in the folder of
+    the `gstack-on-farero` skill.
   - Anything else, such as `bin/`, `browse/`, `design/`, `lib/`, other `scripts/` files and
     skills that are not in this package, is not here.
+- In a chat without gstack skills of its own, read the same text with `plugin_guide` instead:
+  `plugin: "gstack"`, `skill: "<name>"`, and `file` set to a path inside the skill's folder.
+  When the answer gives a next offset, call again with `offset` set to it until you have the
+  whole text.
 - Most skills begin with "Shared preamble (load first)". Read that skill's
   `sections/preamble.md` once in this chat. It holds gstack's question format, voice, writing
   and completion rules. Apply them together with this file.

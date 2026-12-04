@@ -6,11 +6,11 @@ that change it.
 
 ## Start with one search
 
-1. Call `plugin_guide` with plugin `jevgrep` and skill `jevgrep-search`, and read the skill. It
-   tells you the inputs, how to check the scope and how to read a result.
-2. Start each behavior question with one search. Take the handle and the inputs from
-   `plugin_guide`, call `plugin_prepare` with the command `search` and the question, and then
-   call `plugin_run` with the ticket. When the folder is large or its scope is unclear, run
+1. Load the Jevgrep `jevgrep-search` skill with your skill tool. In a chat without it, read it
+   with `plugin_guide`, plugin `jevgrep` and skill `jevgrep-search`. It tells you the inputs, how
+   to check the scope and how to read a result.
+2. Start each behavior question with one search. Call `plugin_prepare` with plugin `jevgrep`, the
+   command `search` and the question, and then call `plugin_run` with the ticket. When the folder is large or its scope is unclear, run
    `files` first with the same `path` and `exclude`.
 3. A search can take minutes. While it runs, and after a lost reply, call `plugin_status` with
    the same ticket. Do not prepare the same search again.

@@ -5,12 +5,14 @@ description: Start here for gstack in Farero. Use when the person asks for gstac
 
 # gstack on Farero
 
-Farero follows gstack’s published releases for the supported skills. Before the first gstack
-skill in a chat, read the package instructions with `plugin_guide` and `plugin: "gstack"`. They
-say how gstack's paths, scripts, questions, helpers and browser steps map to Farero.
+Farero follows gstack’s published releases for the supported skills. Each gstack skill is a
+skill of this chat: load it with your skill tool, and read its other files from its folder. Its
+text starts with the package instructions, which say how gstack's paths, scripts, questions,
+helpers and browser steps map to Farero.
 
-Read a skill with `plugin_guide`, `plugin: "gstack"` and `skill: "<name>"`. Read a file of a
-skill by adding `file`, for example `skill: "review"` and `file: "checklist.md"`.
+In a chat without gstack skills of its own, read a skill with `plugin_guide`, `plugin: "gstack"`
+and `skill: "<name>"`, and a file of a skill by adding `file`, for example `skill: "review"` and
+`file: "checklist.md"`.
 
 ## Skills
 

@@ -1,7 +1,7 @@
 {
 	"adapter": {
 		"name": "jevgrep",
-		"version": "0.8.5-farero.2"
+		"version": "0.8.5-farero.3"
 	},
 	"registry": "https://registry.npmjs.org",
 	"registryKey": {
