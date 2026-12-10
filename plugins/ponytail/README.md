@@ -2,7 +2,9 @@
 
 Turn on Ponytail to have your agent look for the smallest change that solves the task. Install it
 from **Settings → Plugins**, then enable it where you want it. It loads in Claude Code, Codex and
-OpenCode when the provider opens a chat. Start a chat in one of those providers to use it right away.
+OpenCode when the provider opens a chat, and its skills load in Cursor chats too. In Antigravity
+chats the skills stay available through the plugin guide. Start a chat in one of those providers to
+use it right away.
 
 Send `/ponytail lite`, `/ponytail full` or `/ponytail ultra` to choose a level. Use
 `/ponytail off` to switch it off, or `/ponytail default <level>` to set the default for new chats.

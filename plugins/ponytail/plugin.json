@@ -1,8 +1,8 @@
 {
 	"$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
 	"name": "ponytail",
-	"version": "5.3.3-farero.2",
-	"description": "Ponytail runs its own hooks, skills and commands in Claude Code, Codex and OpenCode chats. Use it to find the smallest change that fully solves the task.",
+	"version": "5.3.3-farero.3",
+	"description": "Ponytail runs its own hooks, skills and commands in Claude Code, Codex and OpenCode chats. Its skills also load in Cursor chats and stay available through the plugin guide in Antigravity chats. Use it to find the smallest change that fully solves the task.",
 	"author": { "name": "Farero", "url": "https://farero.ai" },
 	"homepage": "https://github.com/DietrichGebert/ponytail",
 	"repository": "https://github.com/DietrichGebert/ponytail",

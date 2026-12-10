@@ -66,7 +66,7 @@
 		},
 		{
 			"id": "ponytail",
-			"receipt": "ponytail-5.3.3-farero.2.release.json",
+			"receipt": "ponytail-5.3.3-farero.3.release.json",
 			"minAppVersion": "1.267.1",
 			"displayName": "ponytail",
 			"description": "Dietrich Gebert’s Ponytail brings its native hooks, skills and commands to Claude Code, Codex and OpenCode chats.",
