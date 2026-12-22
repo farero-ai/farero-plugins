@@ -19,6 +19,7 @@ the rule here.
   - `ETHOS.md`, `docs/askuserquestion-cjk.md`, `docs/askuserquestion-split.md`,
     `docs/test-value-bar.md` and `scripts/jargon-list.json`: `upstream/<path>` in the folder of
     the `gstack-on-farero` skill.
+  - `design-shotgun/assets/variant-switcher.js`: `upstream/<path>` in that same folder.
   - Anything else, such as `bin/`, `browse/`, `design/`, `lib/`, other `scripts/` files and
     skills that are not in this package, is not here.
 - In a chat without gstack skills of its own, read the same text with `plugin_guide` instead:
@@ -60,7 +61,8 @@ the rule here.
 This package contains no program. Every `gstack-*` command under `bin/`, `$B`, `$D`, `browse`,
 `design`, `make-pdf`, `aside`, `bun run` of a gstack file, and every hook in a skill's
 frontmatter is missing. Never download, install or build them, and never run `./setup`. Do not
-run any file of this package as a program.
+run any file of this package as a program. `variant-switcher.js` is a page script: copy it into a
+design page as `design-shotgun` says, and only the browser that opens the page runs it.
 
 Use these replacements for the scripts that skills call most:
 
@@ -79,11 +81,41 @@ Use these replacements for the scripts that skills call most:
 | `gstack-next-version`, `gstack-version-bump` | There is no version queue. Read `VERSION`, `package.json` and `CHANGELOG.md` and choose the bump as the skill says. |
 | `gstack-learnings-search`, `gstack-decision-search`, `gstack-review-read`, `gstack-context-recovery` | There is no saved gstack history. Continue as the skill says for "no entries found". |
 | `gstack-codex-probe`, `codex exec`, `codex review` | Use the outside voice role. See "Helpers". |
-| `gstack-render`, `$D` mockups and comparison boards | The design binary is unavailable. Take the skill's `DESIGN_NOT_AVAILABLE` path, write the HTML file and give the person its path. |
+| `gstack-render`, `$D` mockups and comparison boards | The design binary is unavailable. In `design-shotgun`, follow "Mockups in design-shotgun". In other skills, take the skill's `DESIGN_NOT_AVAILABLE` path, write the HTML file and give the person its path. |
 
 For another missing script, do the step yourself when the skill says what the script produces
 and your tools can produce it. Otherwise skip the step, and say so in your report when it
 changes the result.
+
+## Mockups in design-shotgun
+
+`design-shotgun` works here without the design binary. Skip its "DESIGN SETUP" check and its
+`DESIGN_SKETCH` fallback, which this package does not have. Choose the mode first:
+
+- When the person asks for working versions, use the skill's live mode.
+- Otherwise make image mockups with your own image tool. When you have none and you can delegate,
+  use an enabled role that makes images, for example `artist`; `list_roles` shows the roles. Do
+  not send a mockup to an image tool of a connected service unless the person asks for it.
+- When you have neither, say so and use live mode.
+
+For image mockups, follow the skill's steps with these changes:
+
+- **Step 3c:** make one image for each confirmed concept, each from its full brief. Give a role all
+  the briefs in one job, and ask for one separate image file per brief and the path of each. When
+  the person wants to improve an existing screen, pass its image file as the reference. A Farero
+  screenshot has no file, so describe that screen in the brief for a role.
+- **Files:** copy each image to `variant-<letter>.png` in the skill's `$_DESIGN_DIR`. Never
+  overwrite an image: add `-2`, `-3` and so on to a name that is taken.
+- **Step 3d:** nothing checks the images for you. Open each one and compare it with its brief: the
+  right screen, readable text, and no missing or invented parts. Make a failed image again once,
+  and report a fault that stays. Then show every image in the chat with its letter and concept name.
+- **Step 4:** write `$_DESIGN_DIR/board-images.json` as the skill says. In place of `$D compare`,
+  write `$_DESIGN_DIR/design-board.html`: one plain page with the images side by side in letter
+  order, each under its letter and concept name, stacked on a narrow screen. Put the images in the
+  page as data URLs, so the one file works anywhere. Give the person its path. There is no board
+  server, so ask for the letter and the notes in the chat, and continue as the skill says for
+  `NO_FEEDBACK_FILE`.
+- **Another round:** make new images from the changed brief and write the page again.
 
 ## Questions
 

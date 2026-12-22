@@ -54,7 +54,7 @@
 		},
 		{
 			"id": "gstack",
-			"receipt": "gstack-2.0.2.pack.json",
+			"receipt": "gstack-2.0.3.pack.json",
 			"minAppVersion": "1.342.0",
 			"displayName": "gstack",
 			"description": "Garry Tan's gstack skills for Farero: the CEO, design, engineering and developer-experience plan reviews and the autoplan chain, pre-landing code review, ship, QA and design and documentation workflows, with roles and Workflow templates. Upstream text is unchanged; gstack's programs and browser daemon are left out.",

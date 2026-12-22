@@ -45,7 +45,7 @@ and `skill: "<name>"`, and a file of a skill by adding `file`, for example `skil
 | `design-review` | Check a live interface for visual and interaction defects, then fix them | Farero's browser tools |
 | `devex-review` | Test a developer product's documentation and first-run flow live | Farero's browser tools |
 | `design-consultation` | Propose a design system and write `DESIGN.md` with an HTML preview | |
-| `design-shotgun` | Explore several design directions as HTML variants and collect feedback | |
+| `design-shotgun` | Explore several design directions as image mockups or working HTML versions and collect feedback | An image tool or an image role for mockups |
 
 ## Roles
 
@@ -82,6 +82,7 @@ Skills point to these gstack files. They are in this skill's folder:
 | gstack path | Read with `skill: "gstack-on-farero"` and `file:` |
 | --- | --- |
 | `ETHOS.md` | `upstream/ETHOS.md` |
+| `design-shotgun/assets/variant-switcher.js` | `upstream/design-shotgun/assets/variant-switcher.js` |
 | `docs/askuserquestion-cjk.md` | `upstream/docs/askuserquestion-cjk.md` |
 | `docs/askuserquestion-split.md` | `upstream/docs/askuserquestion-split.md` |
 | `docs/test-value-bar.md` | `upstream/docs/test-value-bar.md` |

@@ -36,7 +36,7 @@ Farero:
 | `plugin.json` | Manifest with the roles, the Workflow templates and the skill requirements. |
 | `ai.farero/instructions.md` | How gstack's paths, scripts, questions, helpers and browser steps map to Farero. |
 | `roles/*.md` | Instructions for each role. |
-| `skills/gstack-on-farero/` | Entry skill: the skill catalog, roles, templates and limits, and five upstream reference files under `upstream/`. |
+| `skills/gstack-on-farero/` | Entry skill: the skill catalog, roles, templates and limits, and six upstream files under `upstream/`. |
 
 ## Skills
 
@@ -69,10 +69,16 @@ Farero:
 | `design-review` | Checks a live interface for visual and interaction defects, then fixes them | Browser tools |
 | `devex-review` | Tests a developer product's documentation and first-run flow live | Browser tools |
 | `design-consultation` | Proposes a design system and writes `DESIGN.md` with an HTML preview | |
-| `design-shotgun` | Explores several design directions as HTML variants | |
+| `design-shotgun` | Explores several design directions as image mockups or working HTML versions | An image tool or an image role for mockups |
 
-gstack's design program is not in this package. The design skills take their own fallback,
-HTML wireframes and previews, which gstack treats as a supported path.
+gstack's design program is not in this package. In its place, `design-shotgun` makes mockups with
+the chat's own image tool or with one of your roles that makes images, and puts them side by side on
+one HTML page. You pick one in the chat. The agent looks at each image itself, because gstack's
+automatic image check is part of that program. Without an image tool or role, or when you ask for
+working versions, it builds HTML versions on one page with gstack's variant switcher. That script is
+the only upstream script in this package. It runs in the browser that opens the page, and Farero
+never runs it. The other design skills take their own fallback, HTML wireframes and previews, which
+gstack treats as a supported path.
 
 The `autoplan` and `plan-ceo-review` skills declare Claude Code hooks that guard the order of
 their phases. Farero does not install skill hooks, and the hook programs are left out. The agent
